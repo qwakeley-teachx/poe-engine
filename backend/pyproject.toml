@@ -1,0 +1,16 @@
+[project]
+name = "poe-crafting-api"
+version = "0.1.0"
+description = "API for PoE crafting optimizer"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "httpx>=0.25.0",  # for testing FastAPI
+]
